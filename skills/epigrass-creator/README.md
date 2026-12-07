@@ -5,8 +5,11 @@ Create epidemiological metapopulation models using Epigrass through an interacti
 ## Quick Start
 
 ```bash
-npx clawhub install epigrass-creator
+clawhub install fccoelho/epigrass-creator
 ```
+
+Or copy the skill from this repository (`skills/epigrass-creator/`) — see
+[INSTALL.md](INSTALL.md) for both paths and the requirements.
 
 Then ask your OpenClaw agent:
 ```
