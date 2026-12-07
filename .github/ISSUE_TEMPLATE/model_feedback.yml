@@ -1,0 +1,28 @@
+name: What are you trying to model?
+description: Tell us what you came to Epigrass for and what got in the way. Three fields, all optional.
+title: "[feedback] "
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This is not a bug report — it is a demand signal. It tells us which
+        models, scales and workflows to support next. No e-mail, no account,
+        nothing else required.
+  - type: textarea
+    id: goal
+    attributes:
+      label: What were you trying to model?
+      description: Disease, place, time horizon — as specific or as vague as you like.
+      placeholder: "Dengue in two neighbouring municipalities, one season ahead, to compare vector-control scenarios."
+  - type: textarea
+    id: blocked
+    attributes:
+      label: Where did it stop?
+      description: Install, finding an example, parameters, network, output, something else.
+      placeholder: "I could not work out how to build edges.csv from my own coordinates."
+  - type: textarea
+    id: missing
+    attributes:
+      label: What was missing?
+      description: A feature, an example, a document, a number.
