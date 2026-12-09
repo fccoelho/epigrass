@@ -1,7 +1,7 @@
 ---
 name: epigrass-creator
 description: Create Epigrass epidemiological models through step-by-step guided specification. Build metapopulation models (SIR, SEIR, SEIS, SIS, SI) with geographic networks. Supports GeoPackage import for real-world spatial data.
-version: 1.1.2
+version: 1.1.3
 metadata:
   openclaw:
     requires:

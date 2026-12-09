@@ -2,6 +2,12 @@
 
 All notable changes to the Epigrass Creator Skill will be documented in this file.
 
+## [1.1.3] - 2026-12-09
+
+### Fixed
+- **Correct install instructions** - Added `INSTALL.md` documenting the ClawHub (`clawhub install fccoelho/epigrass-creator`) and from-source install paths; removed reference to the non-existent `fccoelho/opencode-skill-epigrass` repository (closes #16)
+- **README quick start** - Fixed the install command and copy-from-source instructions
+
 ## [1.1.2] - 2026-11-25
 
 ### Fixed
